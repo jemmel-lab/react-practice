@@ -1,0 +1,28 @@
+.counter {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: darkgoldenrod;
+
+    span {
+        font-size: 4rem;
+        font-weight: bold;
+    }
+
+    .controls {
+        display: flex;
+        gap: .4rem;
+
+        button {
+            padding: 5px 10px;
+            border: none;
+            border-radius: 5px;
+            font-size: 2rem;
+
+            &:hover {
+                background-color: aliceblue;
+            }
+        }
+    }
+}
